@@ -1,0 +1,31 @@
+{
+  "name": "introtobackend",
+  "version": "1.0.0",
+  "description": "tutorial on backend",
+  "homepage": "https://github.com/chichi-ifeadi/into-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/chichi-ifeadi/into-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chichi-ifeadi/into-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "Chidera",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2"
+  }
+}
